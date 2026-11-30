@@ -8,7 +8,7 @@ st.set_page_config(page_title="For Chichi ♡", page_icon="💗", layout="center
 
 IST = ZoneInfo("Asia/Kolkata")
 UNLOCK_TIME = datetime(2026, 12, 8, 0, 0, 0, tzinfo=IST)
-TEST_MODE = False  # True = skip countdown for testing. Set back to False before sharing!
+TEST_MODE = True  # True = skip countdown for testing. Set back to False before sharing!
 
 # ---------- DESIGN ----------
 st.markdown("""
